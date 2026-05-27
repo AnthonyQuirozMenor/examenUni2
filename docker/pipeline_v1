@@ -1,0 +1,78 @@
+pipeline {
+    agent any
+
+    tools {
+        maven 'MAVEN_HOME'
+    }
+
+    environment {
+        DOCKER_PROJECT_NAME = 'api-orders'
+        APP_CONTAINER_NAME = 'api-orders'
+        REPO_URL = 'https://github.com/AnthonyQuirozMenor/examenUni2.git'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                timeout(time: 10, unit: 'MINUTES') {
+                    echo '=== CLONACIÓN DEL REPOSITORIO ==='
+                    cleanWs()
+                    git branch: 'master', url: "${REPO_URL}"
+                    echo '=== CLONACIÓN COMPLETADA ==='
+                }
+            }
+        }
+
+        stage('Build & Test') {
+            steps {
+                timeout(time: 20, unit: 'MINUTES') {
+                    echo '=== CONSTRUCCIÓN Y PRUEBAS ==='
+                    sh 'mvn clean test'
+                    echo '=== BUILD COMPLETADO ==='
+                }
+            }
+        }
+
+        stage('SonarQube Analysis') {
+            steps {
+                timeout(time: 10, unit: 'MINUTES') {
+                    echo '=== ANÁLISIS DE CALIDAD ==='
+                    withSonarQubeEnv('sonarqube') {
+                        sh 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:3.9.0.2155:sonar -Pcoverage'
+                    }
+                    echo '=== ANÁLISIS COMPLETADO ==='
+                }
+            }
+        }
+
+        stage('Docker Build & Deploy') {
+            steps {
+                echo '=== DESPLIEGUE ==='
+                script {
+                    try {
+                        sh "docker stop ${APP_CONTAINER_NAME}"
+                        sh "docker rm ${APP_CONTAINER_NAME}"
+                    } catch (Exception e) {
+                        echo "Contenedor no existia: ${e.getMessage()}"
+                    }
+                    sh 'mvn -DskipTests clean package'
+                    sh "docker build -t ${APP_CONTAINER_NAME} ."
+                    sh "docker run -d -p 8081:8081 --name ${APP_CONTAINER_NAME} ${APP_CONTAINER_NAME}"
+                }
+                echo '=== DESPLIEGUE COMPLETADO ==='
+            }
+        }
+    }
+
+    post {
+        always {
+            echo '=== FIN DEL PIPELINE ==='
+        }
+        success {
+            echo 'Pipeline completado exitosamente'
+        }
+        failure {
+            echo 'Pipeline falló'
+        }
+    }
+}
