@@ -1,0 +1,725 @@
+2026-05-26 19:49:58,376 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-05-26 19:49:58,394 INFO o.a.j.JMeter: Loading user properties from: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\apache-jmeter-5.6.3\bin\user.properties
+2026-05-26 19:49:58,395 INFO o.a.j.JMeter: Loading system properties from: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\apache-jmeter-5.6.3\bin\system.properties
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: Version 5.6.3
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: java.version=21.0.9
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: os.name=Windows 11
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: os.arch=amd64
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: os.version=10.0
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-05-26 19:49:58,401 INFO o.a.j.JMeter: java.awt.headless=true
+2026-05-26 19:49:58,402 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-05-26 19:49:58,402 INFO o.a.j.JMeter: Available Processors =16
+2026-05-26 19:49:58,409 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-05-26 19:49:58,409 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-05-26 19:49:58,409 INFO o.a.j.JMeter: JMeterHome=C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\apache-jmeter-5.6.3
+2026-05-26 19:49:58,409 INFO o.a.j.JMeter: user.dir  =C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders
+2026-05-26 19:49:58,410 INFO o.a.j.JMeter: PWD       =C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders
+2026-05-26 19:50:07,934 INFO o.a.j.JMeter: IP: 169.254.25.134 Name: DESKTOP-LTKJ9KG FullName: DESKTOP-LTKJ9KG
+2026-05-26 19:50:07,957 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\reporte_jmeter'
+2026-05-26 19:50:07,959 INFO o.a.j.s.FileServer: Default base='C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders'
+2026-05-26 19:50:07,961 INFO o.a.j.s.FileServer: Set new base='C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders'
+2026-05-26 19:50:08,107 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-05-26 19:50:08,141 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-05-26 19:50:08,145 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-05-26 19:50:08,148 INFO o.a.j.s.SaveService: Loading file: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\test-orders.jmx
+2026-05-26 19:50:08,204 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-26 19:50:08,205 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-26 19:50:08,205 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-26 19:50:08,205 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-05-26 19:50:08,205 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-05-26 19:50:08,205 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-05-26 19:50:08,217 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-05-26 19:50:08,231 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-05-26 19:50:08,231 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\results.jtl
+2026-05-26 19:50:08,232 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-05-26 19:50:08,233 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-05-26 19:50:08,238 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-05-26 19:50:08,242 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-05-26 19:50:08,242 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-05-26 19:50:08,242 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-05-26 19:50:08,242 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-05-26 19:50:08,242 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-05-26 19:50:08,242 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-05-26 19:50:08,242 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-05-26 19:50:08,243 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-05-26 19:50:08,247 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,247 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,247 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,248 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,248 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,248 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,248 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,248 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,248 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,248 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-05-26 19:50:08,250 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-05-26 19:50:08,250 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-05-26 19:50:08,250 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-05-26 19:50:08,250 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-05-26 19:50:08,250 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-05-26 19:50:08,250 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-05-26 19:50:08,268 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-05-26 19:50:08,269 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-05-26 19:50:08,270 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-05-26 19:50:08,275 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-05-26 19:50:08,275 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-05-26 19:50:08,361 INFO o.a.j.JMeter: Running test (1779843008361)
+2026-05-26 19:50:08,383 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-05-26 19:50:08,383 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Thread Group.
+2026-05-26 19:50:08,383 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-05-26 19:50:08,383 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=200 ramp-up=10 delayedStart=false
+2026-05-26 19:50:08,394 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-05-26 19:50:08,423 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-LTKJ9KG
+2026-05-26 19:50:08,438 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-2
+2026-05-26 19:50:08,443 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-05-26 19:50:08,446 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-05-26 19:50:08,446 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-05-26 19:50:08,446 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-05-26 19:50:08,446 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-05-26 19:50:08,451 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-05-26 19:50:08,451 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-05-26 19:50:08,489 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-3
+2026-05-26 19:50:08,538 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-4
+2026-05-26 19:50:08,588 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-5
+2026-05-26 19:50:08,638 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-6
+2026-05-26 19:50:08,687 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-7
+2026-05-26 19:50:08,737 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-8
+2026-05-26 19:50:08,786 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-9
+2026-05-26 19:50:08,836 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-10
+2026-05-26 19:50:08,884 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-11
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-9
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-8
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-9
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-11
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-8
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-4
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-7
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-5
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-4
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-7
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-6
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-5
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-2
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-12
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-2
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-10
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-11
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-3
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-10
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-6
+2026-05-26 19:50:08,934 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-3
+2026-05-26 19:50:08,941 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-12
+2026-05-26 19:50:08,941 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-12
+2026-05-26 19:50:08,985 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-13
+2026-05-26 19:50:08,991 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-13
+2026-05-26 19:50:08,991 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-13
+2026-05-26 19:50:09,035 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-14
+2026-05-26 19:50:09,043 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-14
+2026-05-26 19:50:09,043 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-14
+2026-05-26 19:50:09,085 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-15
+2026-05-26 19:50:09,093 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-15
+2026-05-26 19:50:09,093 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-15
+2026-05-26 19:50:09,135 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-16
+2026-05-26 19:50:09,142 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-16
+2026-05-26 19:50:09,142 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-16
+2026-05-26 19:50:09,184 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-17
+2026-05-26 19:50:09,191 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-17
+2026-05-26 19:50:09,191 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-17
+2026-05-26 19:50:09,234 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-18
+2026-05-26 19:50:09,242 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-18
+2026-05-26 19:50:09,242 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-18
+2026-05-26 19:50:09,285 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-19
+2026-05-26 19:50:09,292 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-19
+2026-05-26 19:50:09,292 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-19
+2026-05-26 19:50:09,335 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-20
+2026-05-26 19:50:09,342 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-20
+2026-05-26 19:50:09,342 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-20
+2026-05-26 19:50:09,384 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-21
+2026-05-26 19:50:09,392 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-21
+2026-05-26 19:50:09,392 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-21
+2026-05-26 19:50:09,435 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-22
+2026-05-26 19:50:09,440 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-22
+2026-05-26 19:50:09,440 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-22
+2026-05-26 19:50:09,485 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-23
+2026-05-26 19:50:09,492 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-23
+2026-05-26 19:50:09,493 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-23
+2026-05-26 19:50:09,535 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-24
+2026-05-26 19:50:09,542 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-24
+2026-05-26 19:50:09,543 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-24
+2026-05-26 19:50:09,583 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-25
+2026-05-26 19:50:09,589 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-25
+2026-05-26 19:50:09,589 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-25
+2026-05-26 19:50:09,634 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-26
+2026-05-26 19:50:09,639 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-26
+2026-05-26 19:50:09,639 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-26
+2026-05-26 19:50:09,686 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-27
+2026-05-26 19:50:09,693 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-27
+2026-05-26 19:50:09,693 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-27
+2026-05-26 19:50:09,736 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-28
+2026-05-26 19:50:09,742 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-28
+2026-05-26 19:50:09,742 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-28
+2026-05-26 19:50:09,784 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-29
+2026-05-26 19:50:09,792 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-29
+2026-05-26 19:50:09,792 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-29
+2026-05-26 19:50:09,834 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-30
+2026-05-26 19:50:09,843 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-30
+2026-05-26 19:50:09,843 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-30
+2026-05-26 19:50:09,883 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-31
+2026-05-26 19:50:09,895 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-31
+2026-05-26 19:50:09,895 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-31
+2026-05-26 19:50:09,935 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-32
+2026-05-26 19:50:09,944 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-32
+2026-05-26 19:50:09,944 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-32
+2026-05-26 19:50:09,984 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-33
+2026-05-26 19:50:09,994 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-33
+2026-05-26 19:50:09,994 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-33
+2026-05-26 19:50:10,034 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-34
+2026-05-26 19:50:10,043 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-34
+2026-05-26 19:50:10,043 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-34
+2026-05-26 19:50:10,085 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-35
+2026-05-26 19:50:10,093 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-35
+2026-05-26 19:50:10,093 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-35
+2026-05-26 19:50:10,133 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-36
+2026-05-26 19:50:10,141 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-36
+2026-05-26 19:50:10,141 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-36
+2026-05-26 19:50:10,184 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-37
+2026-05-26 19:50:10,193 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-37
+2026-05-26 19:50:10,193 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-37
+2026-05-26 19:50:10,233 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-38
+2026-05-26 19:50:10,240 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-38
+2026-05-26 19:50:10,240 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-38
+2026-05-26 19:50:10,283 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-39
+2026-05-26 19:50:10,290 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-39
+2026-05-26 19:50:10,290 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-39
+2026-05-26 19:50:10,334 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-40
+2026-05-26 19:50:10,340 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-40
+2026-05-26 19:50:10,341 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-40
+2026-05-26 19:50:10,385 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-41
+2026-05-26 19:50:10,395 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-41
+2026-05-26 19:50:10,395 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-41
+2026-05-26 19:50:10,437 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-42
+2026-05-26 19:50:10,446 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-42
+2026-05-26 19:50:10,446 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-42
+2026-05-26 19:50:10,483 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-43
+2026-05-26 19:50:10,493 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-43
+2026-05-26 19:50:10,493 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-43
+2026-05-26 19:50:10,533 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-44
+2026-05-26 19:50:10,542 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-44
+2026-05-26 19:50:10,542 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-44
+2026-05-26 19:50:10,583 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-45
+2026-05-26 19:50:10,590 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-45
+2026-05-26 19:50:10,590 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-45
+2026-05-26 19:50:10,634 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-46
+2026-05-26 19:50:10,641 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-46
+2026-05-26 19:50:10,641 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-46
+2026-05-26 19:50:10,683 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-47
+2026-05-26 19:50:10,689 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-47
+2026-05-26 19:50:10,690 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-47
+2026-05-26 19:50:10,734 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-48
+2026-05-26 19:50:10,740 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-48
+2026-05-26 19:50:10,740 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-48
+2026-05-26 19:50:10,783 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-49
+2026-05-26 19:50:10,795 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-49
+2026-05-26 19:50:10,795 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-49
+2026-05-26 19:50:10,835 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-50
+2026-05-26 19:50:10,845 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-50
+2026-05-26 19:50:10,845 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-50
+2026-05-26 19:50:10,883 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-51
+2026-05-26 19:50:10,892 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-51
+2026-05-26 19:50:10,892 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-51
+2026-05-26 19:50:10,933 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-52
+2026-05-26 19:50:10,940 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-52
+2026-05-26 19:50:10,940 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-52
+2026-05-26 19:50:10,984 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-53
+2026-05-26 19:50:10,995 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-53
+2026-05-26 19:50:10,995 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-53
+2026-05-26 19:50:11,033 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-54
+2026-05-26 19:50:11,044 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-54
+2026-05-26 19:50:11,044 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-54
+2026-05-26 19:50:11,084 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-55
+2026-05-26 19:50:11,091 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-55
+2026-05-26 19:50:11,092 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-55
+2026-05-26 19:50:11,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-56
+2026-05-26 19:50:11,141 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-56
+2026-05-26 19:50:11,141 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-56
+2026-05-26 19:50:11,184 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-57
+2026-05-26 19:50:11,194 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-57
+2026-05-26 19:50:11,194 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-57
+2026-05-26 19:50:11,235 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-58
+2026-05-26 19:50:11,246 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-58
+2026-05-26 19:50:11,246 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-58
+2026-05-26 19:50:11,285 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-59
+2026-05-26 19:50:11,297 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-59
+2026-05-26 19:50:11,297 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-59
+2026-05-26 19:50:11,333 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-60
+2026-05-26 19:50:11,342 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-60
+2026-05-26 19:50:11,342 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-60
+2026-05-26 19:50:11,384 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-61
+2026-05-26 19:50:11,394 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-61
+2026-05-26 19:50:11,394 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-61
+2026-05-26 19:50:11,435 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-62
+2026-05-26 19:50:11,443 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-62
+2026-05-26 19:50:11,443 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-62
+2026-05-26 19:50:11,485 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-63
+2026-05-26 19:50:11,494 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-63
+2026-05-26 19:50:11,494 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-63
+2026-05-26 19:50:11,533 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-64
+2026-05-26 19:50:11,542 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-64
+2026-05-26 19:50:11,542 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-64
+2026-05-26 19:50:11,583 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-65
+2026-05-26 19:50:11,594 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-65
+2026-05-26 19:50:11,594 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-65
+2026-05-26 19:50:11,634 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-66
+2026-05-26 19:50:11,641 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-66
+2026-05-26 19:50:11,641 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-66
+2026-05-26 19:50:11,684 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-67
+2026-05-26 19:50:11,689 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-67
+2026-05-26 19:50:11,689 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-67
+2026-05-26 19:50:11,734 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-68
+2026-05-26 19:50:11,743 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-68
+2026-05-26 19:50:11,743 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-68
+2026-05-26 19:50:11,784 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-69
+2026-05-26 19:50:11,796 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-69
+2026-05-26 19:50:11,796 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-69
+2026-05-26 19:50:11,835 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-70
+2026-05-26 19:50:11,844 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-70
+2026-05-26 19:50:11,845 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-70
+2026-05-26 19:50:11,885 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-71
+2026-05-26 19:50:11,892 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-71
+2026-05-26 19:50:11,892 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-71
+2026-05-26 19:50:11,934 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-72
+2026-05-26 19:50:11,942 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-72
+2026-05-26 19:50:11,942 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-72
+2026-05-26 19:50:11,984 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-73
+2026-05-26 19:50:11,995 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-73
+2026-05-26 19:50:11,995 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-73
+2026-05-26 19:50:12,034 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-74
+2026-05-26 19:50:12,044 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-74
+2026-05-26 19:50:12,044 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-74
+2026-05-26 19:50:12,084 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-75
+2026-05-26 19:50:12,093 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-75
+2026-05-26 19:50:12,093 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-75
+2026-05-26 19:50:12,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-76
+2026-05-26 19:50:12,141 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-76
+2026-05-26 19:50:12,142 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-76
+2026-05-26 19:50:12,184 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-77
+2026-05-26 19:50:12,189 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-77
+2026-05-26 19:50:12,190 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-77
+2026-05-26 19:50:12,234 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-78
+2026-05-26 19:50:12,242 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-78
+2026-05-26 19:50:12,242 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-78
+2026-05-26 19:50:12,283 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-79
+2026-05-26 19:50:12,290 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-79
+2026-05-26 19:50:12,291 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-79
+2026-05-26 19:50:12,335 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-80
+2026-05-26 19:50:12,344 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-80
+2026-05-26 19:50:12,344 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-80
+2026-05-26 19:50:12,383 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-81
+2026-05-26 19:50:12,396 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-81
+2026-05-26 19:50:12,396 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-81
+2026-05-26 19:50:12,434 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-82
+2026-05-26 19:50:12,447 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-82
+2026-05-26 19:50:12,447 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-82
+2026-05-26 19:50:12,484 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-83
+2026-05-26 19:50:12,495 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-83
+2026-05-26 19:50:12,495 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-83
+2026-05-26 19:50:12,535 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-84
+2026-05-26 19:50:12,545 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-84
+2026-05-26 19:50:12,545 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-84
+2026-05-26 19:50:12,585 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-85
+2026-05-26 19:50:12,596 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-85
+2026-05-26 19:50:12,597 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-85
+2026-05-26 19:50:12,634 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-86
+2026-05-26 19:50:12,645 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-86
+2026-05-26 19:50:12,645 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-86
+2026-05-26 19:50:12,684 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-87
+2026-05-26 19:50:12,693 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-87
+2026-05-26 19:50:12,693 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-87
+2026-05-26 19:50:12,736 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-88
+2026-05-26 19:50:12,745 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-88
+2026-05-26 19:50:12,745 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-88
+2026-05-26 19:50:12,785 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-89
+2026-05-26 19:50:12,790 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-89
+2026-05-26 19:50:12,790 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-89
+2026-05-26 19:50:12,834 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-90
+2026-05-26 19:50:12,842 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-90
+2026-05-26 19:50:12,842 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-90
+2026-05-26 19:50:12,884 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-91
+2026-05-26 19:50:12,893 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-91
+2026-05-26 19:50:12,893 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-91
+2026-05-26 19:50:12,934 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-92
+2026-05-26 19:50:12,946 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-92
+2026-05-26 19:50:12,946 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-92
+2026-05-26 19:50:12,985 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-93
+2026-05-26 19:50:12,996 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-93
+2026-05-26 19:50:12,996 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-93
+2026-05-26 19:50:13,035 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-94
+2026-05-26 19:50:13,044 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-94
+2026-05-26 19:50:13,044 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-94
+2026-05-26 19:50:13,085 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-95
+2026-05-26 19:50:13,090 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-95
+2026-05-26 19:50:13,090 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-95
+2026-05-26 19:50:13,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-96
+2026-05-26 19:50:13,145 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-96
+2026-05-26 19:50:13,145 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-96
+2026-05-26 19:50:13,184 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-97
+2026-05-26 19:50:13,191 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-97
+2026-05-26 19:50:13,191 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-97
+2026-05-26 19:50:13,235 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-98
+2026-05-26 19:50:13,242 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-98
+2026-05-26 19:50:13,242 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-98
+2026-05-26 19:50:13,285 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-99
+2026-05-26 19:50:13,290 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-99
+2026-05-26 19:50:13,291 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-99
+2026-05-26 19:50:13,334 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-100
+2026-05-26 19:50:13,341 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-100
+2026-05-26 19:50:13,341 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-100
+2026-05-26 19:50:13,385 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-101
+2026-05-26 19:50:13,396 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-101
+2026-05-26 19:50:13,396 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-101
+2026-05-26 19:50:13,434 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-102
+2026-05-26 19:50:13,445 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-102
+2026-05-26 19:50:13,445 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-102
+2026-05-26 19:50:13,484 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-103
+2026-05-26 19:50:13,496 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-103
+2026-05-26 19:50:13,496 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-103
+2026-05-26 19:50:13,535 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-104
+2026-05-26 19:50:13,546 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-104
+2026-05-26 19:50:13,546 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-104
+2026-05-26 19:50:13,584 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-105
+2026-05-26 19:50:13,596 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-105
+2026-05-26 19:50:13,596 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-105
+2026-05-26 19:50:13,634 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-106
+2026-05-26 19:50:13,642 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-106
+2026-05-26 19:50:13,642 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-106
+2026-05-26 19:50:13,684 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-107
+2026-05-26 19:50:13,694 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-107
+2026-05-26 19:50:13,695 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-107
+2026-05-26 19:50:13,734 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-108
+2026-05-26 19:50:13,738 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-108
+2026-05-26 19:50:13,738 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-108
+2026-05-26 19:50:13,785 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-109
+2026-05-26 19:50:13,792 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-109
+2026-05-26 19:50:13,792 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-109
+2026-05-26 19:50:13,835 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-110
+2026-05-26 19:50:13,841 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-110
+2026-05-26 19:50:13,841 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-110
+2026-05-26 19:50:13,884 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-111
+2026-05-26 19:50:13,889 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-111
+2026-05-26 19:50:13,889 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-111
+2026-05-26 19:50:13,933 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-112
+2026-05-26 19:50:13,938 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-112
+2026-05-26 19:50:13,939 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-112
+2026-05-26 19:50:13,984 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-113
+2026-05-26 19:50:13,995 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-113
+2026-05-26 19:50:13,995 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-113
+2026-05-26 19:50:14,033 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-114
+2026-05-26 19:50:14,045 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-114
+2026-05-26 19:50:14,045 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-114
+2026-05-26 19:50:14,083 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-115
+2026-05-26 19:50:14,091 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-115
+2026-05-26 19:50:14,091 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-115
+2026-05-26 19:50:14,135 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-116
+2026-05-26 19:50:14,142 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-116
+2026-05-26 19:50:14,142 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-116
+2026-05-26 19:50:14,185 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-117
+2026-05-26 19:50:14,191 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-117
+2026-05-26 19:50:14,191 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-117
+2026-05-26 19:50:14,233 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-118
+2026-05-26 19:50:14,238 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-118
+2026-05-26 19:50:14,238 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-118
+2026-05-26 19:50:14,283 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-119
+2026-05-26 19:50:14,290 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-119
+2026-05-26 19:50:14,290 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-119
+2026-05-26 19:50:14,334 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-120
+2026-05-26 19:50:14,343 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-120
+2026-05-26 19:50:14,343 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-120
+2026-05-26 19:50:14,383 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-121
+2026-05-26 19:50:14,391 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-121
+2026-05-26 19:50:14,392 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-121
+2026-05-26 19:50:14,434 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-122
+2026-05-26 19:50:14,440 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-122
+2026-05-26 19:50:14,440 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-122
+2026-05-26 19:50:14,484 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-123
+2026-05-26 19:50:14,491 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-123
+2026-05-26 19:50:14,491 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-123
+2026-05-26 19:50:14,534 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-124
+2026-05-26 19:50:14,542 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-124
+2026-05-26 19:50:14,542 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-124
+2026-05-26 19:50:14,585 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-125
+2026-05-26 19:50:14,593 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-125
+2026-05-26 19:50:14,593 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-125
+2026-05-26 19:50:14,637 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-126
+2026-05-26 19:50:14,643 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-126
+2026-05-26 19:50:14,643 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-126
+2026-05-26 19:50:14,684 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-127
+2026-05-26 19:50:14,690 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-127
+2026-05-26 19:50:14,690 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-127
+2026-05-26 19:50:14,733 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-128
+2026-05-26 19:50:14,743 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-128
+2026-05-26 19:50:14,743 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-128
+2026-05-26 19:50:14,785 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-129
+2026-05-26 19:50:14,793 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-129
+2026-05-26 19:50:14,793 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-129
+2026-05-26 19:50:14,834 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-130
+2026-05-26 19:50:14,840 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-130
+2026-05-26 19:50:14,840 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-130
+2026-05-26 19:50:14,884 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-131
+2026-05-26 19:50:14,891 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-131
+2026-05-26 19:50:14,891 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-131
+2026-05-26 19:50:14,933 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-132
+2026-05-26 19:50:14,941 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-132
+2026-05-26 19:50:14,941 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-132
+2026-05-26 19:50:14,986 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-133
+2026-05-26 19:50:14,993 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-133
+2026-05-26 19:50:14,993 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-133
+2026-05-26 19:50:15,036 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-134
+2026-05-26 19:50:15,041 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-134
+2026-05-26 19:50:15,041 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-134
+2026-05-26 19:50:15,083 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-135
+2026-05-26 19:50:15,089 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-135
+2026-05-26 19:50:15,089 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-135
+2026-05-26 19:50:15,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-136
+2026-05-26 19:50:15,140 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-136
+2026-05-26 19:50:15,140 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-136
+2026-05-26 19:50:15,184 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-137
+2026-05-26 19:50:15,193 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-137
+2026-05-26 19:50:15,193 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-137
+2026-05-26 19:50:15,235 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-138
+2026-05-26 19:50:15,242 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-138
+2026-05-26 19:50:15,242 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-138
+2026-05-26 19:50:15,283 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-139
+2026-05-26 19:50:15,292 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-139
+2026-05-26 19:50:15,292 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-139
+2026-05-26 19:50:15,333 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-140
+2026-05-26 19:50:15,342 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-140
+2026-05-26 19:50:15,342 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-140
+2026-05-26 19:50:15,384 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-141
+2026-05-26 19:50:15,394 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-141
+2026-05-26 19:50:15,394 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-141
+2026-05-26 19:50:15,435 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-142
+2026-05-26 19:50:15,446 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-142
+2026-05-26 19:50:15,446 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-142
+2026-05-26 19:50:15,486 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-143
+2026-05-26 19:50:15,493 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-143
+2026-05-26 19:50:15,493 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-143
+2026-05-26 19:50:15,535 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-144
+2026-05-26 19:50:15,542 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-144
+2026-05-26 19:50:15,543 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-144
+2026-05-26 19:50:15,584 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-145
+2026-05-26 19:50:15,591 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-145
+2026-05-26 19:50:15,591 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-145
+2026-05-26 19:50:15,635 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-146
+2026-05-26 19:50:15,641 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-146
+2026-05-26 19:50:15,642 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-146
+2026-05-26 19:50:15,687 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-147
+2026-05-26 19:50:15,690 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-147
+2026-05-26 19:50:15,690 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-147
+2026-05-26 19:50:15,733 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-148
+2026-05-26 19:50:15,741 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-148
+2026-05-26 19:50:15,741 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-148
+2026-05-26 19:50:15,783 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-149
+2026-05-26 19:50:15,793 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-149
+2026-05-26 19:50:15,793 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-149
+2026-05-26 19:50:15,835 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-150
+2026-05-26 19:50:15,845 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-150
+2026-05-26 19:50:15,845 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-150
+2026-05-26 19:50:15,885 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-151
+2026-05-26 19:50:15,894 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-151
+2026-05-26 19:50:15,895 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-151
+2026-05-26 19:50:15,933 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-152
+2026-05-26 19:50:15,943 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-152
+2026-05-26 19:50:15,943 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-152
+2026-05-26 19:50:15,983 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-153
+2026-05-26 19:50:15,993 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-153
+2026-05-26 19:50:15,993 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-153
+2026-05-26 19:50:16,033 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-154
+2026-05-26 19:50:16,045 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-154
+2026-05-26 19:50:16,045 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-154
+2026-05-26 19:50:16,085 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-155
+2026-05-26 19:50:16,090 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-155
+2026-05-26 19:50:16,091 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-155
+2026-05-26 19:50:16,133 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-156
+2026-05-26 19:50:16,138 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-156
+2026-05-26 19:50:16,138 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-156
+2026-05-26 19:50:16,183 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-157
+2026-05-26 19:50:16,189 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-157
+2026-05-26 19:50:16,189 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-157
+2026-05-26 19:50:16,234 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-158
+2026-05-26 19:50:16,244 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-158
+2026-05-26 19:50:16,244 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-158
+2026-05-26 19:50:16,284 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-159
+2026-05-26 19:50:16,291 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-159
+2026-05-26 19:50:16,292 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-159
+2026-05-26 19:50:16,334 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-160
+2026-05-26 19:50:16,342 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-160
+2026-05-26 19:50:16,342 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-160
+2026-05-26 19:50:16,384 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-161
+2026-05-26 19:50:16,388 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-161
+2026-05-26 19:50:16,388 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-161
+2026-05-26 19:50:16,433 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-162
+2026-05-26 19:50:16,441 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-162
+2026-05-26 19:50:16,441 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-162
+2026-05-26 19:50:16,484 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-163
+2026-05-26 19:50:16,495 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-163
+2026-05-26 19:50:16,495 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-163
+2026-05-26 19:50:16,535 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-164
+2026-05-26 19:50:16,546 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-164
+2026-05-26 19:50:16,546 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-164
+2026-05-26 19:50:16,584 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-165
+2026-05-26 19:50:16,594 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-165
+2026-05-26 19:50:16,594 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-165
+2026-05-26 19:50:16,633 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-166
+2026-05-26 19:50:16,645 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-166
+2026-05-26 19:50:16,645 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-166
+2026-05-26 19:50:16,684 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-167
+2026-05-26 19:50:16,696 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-167
+2026-05-26 19:50:16,696 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-167
+2026-05-26 19:50:16,735 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-168
+2026-05-26 19:50:16,747 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-168
+2026-05-26 19:50:16,747 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-168
+2026-05-26 19:50:16,784 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-169
+2026-05-26 19:50:16,795 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-169
+2026-05-26 19:50:16,795 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-169
+2026-05-26 19:50:16,834 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-170
+2026-05-26 19:50:16,843 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-170
+2026-05-26 19:50:16,843 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-170
+2026-05-26 19:50:16,884 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-171
+2026-05-26 19:50:16,895 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-171
+2026-05-26 19:50:16,895 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-171
+2026-05-26 19:50:16,936 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-172
+2026-05-26 19:50:16,943 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-172
+2026-05-26 19:50:16,944 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-172
+2026-05-26 19:50:16,985 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-173
+2026-05-26 19:50:16,995 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-173
+2026-05-26 19:50:16,995 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-173
+2026-05-26 19:50:17,034 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-174
+2026-05-26 19:50:17,044 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-174
+2026-05-26 19:50:17,044 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-174
+2026-05-26 19:50:17,083 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-175
+2026-05-26 19:50:17,091 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-175
+2026-05-26 19:50:17,092 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-175
+2026-05-26 19:50:17,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-176
+2026-05-26 19:50:17,140 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-176
+2026-05-26 19:50:17,140 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-176
+2026-05-26 19:50:17,183 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-177
+2026-05-26 19:50:17,190 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-177
+2026-05-26 19:50:17,190 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-177
+2026-05-26 19:50:17,235 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-178
+2026-05-26 19:50:17,241 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-178
+2026-05-26 19:50:17,241 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-178
+2026-05-26 19:50:17,284 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-179
+2026-05-26 19:50:17,290 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-179
+2026-05-26 19:50:17,290 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-179
+2026-05-26 19:50:17,333 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-180
+2026-05-26 19:50:17,342 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-180
+2026-05-26 19:50:17,343 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-180
+2026-05-26 19:50:17,383 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-181
+2026-05-26 19:50:17,393 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-181
+2026-05-26 19:50:17,393 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-181
+2026-05-26 19:50:17,433 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-182
+2026-05-26 19:50:17,443 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-182
+2026-05-26 19:50:17,443 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-182
+2026-05-26 19:50:17,484 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-183
+2026-05-26 19:50:17,493 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-183
+2026-05-26 19:50:17,494 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-183
+2026-05-26 19:50:17,533 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-184
+2026-05-26 19:50:17,543 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-184
+2026-05-26 19:50:17,543 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-184
+2026-05-26 19:50:17,584 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-185
+2026-05-26 19:50:17,591 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-185
+2026-05-26 19:50:17,591 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-185
+2026-05-26 19:50:17,634 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-186
+2026-05-26 19:50:17,642 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-186
+2026-05-26 19:50:17,642 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-186
+2026-05-26 19:50:17,684 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-187
+2026-05-26 19:50:17,693 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-187
+2026-05-26 19:50:17,693 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-187
+2026-05-26 19:50:17,734 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-188
+2026-05-26 19:50:17,740 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-188
+2026-05-26 19:50:17,740 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-188
+2026-05-26 19:50:17,784 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-189
+2026-05-26 19:50:17,792 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-189
+2026-05-26 19:50:17,792 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-189
+2026-05-26 19:50:17,835 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-190
+2026-05-26 19:50:17,841 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-190
+2026-05-26 19:50:17,841 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-190
+2026-05-26 19:50:17,884 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-191
+2026-05-26 19:50:17,893 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-191
+2026-05-26 19:50:17,894 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-191
+2026-05-26 19:50:17,935 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-192
+2026-05-26 19:50:17,941 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-192
+2026-05-26 19:50:17,941 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-192
+2026-05-26 19:50:17,985 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-193
+2026-05-26 19:50:17,992 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-193
+2026-05-26 19:50:17,992 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-193
+2026-05-26 19:50:18,035 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-194
+2026-05-26 19:50:18,040 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-194
+2026-05-26 19:50:18,040 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-194
+2026-05-26 19:50:18,084 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-195
+2026-05-26 19:50:18,092 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-195
+2026-05-26 19:50:18,092 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-195
+2026-05-26 19:50:18,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-196
+2026-05-26 19:50:18,140 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-196
+2026-05-26 19:50:18,140 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-196
+2026-05-26 19:50:18,184 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-197
+2026-05-26 19:50:18,189 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-197
+2026-05-26 19:50:18,189 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-197
+2026-05-26 19:50:18,234 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-198
+2026-05-26 19:50:18,239 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-198
+2026-05-26 19:50:18,240 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-198
+2026-05-26 19:50:18,286 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-199
+2026-05-26 19:50:18,295 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-199
+2026-05-26 19:50:18,295 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-199
+2026-05-26 19:50:18,335 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-200
+2026-05-26 19:50:18,341 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-200
+2026-05-26 19:50:18,341 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-200
+2026-05-26 19:50:18,342 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-05-26 19:50:18,343 INFO o.a.j.r.Summariser: summary =    200 in 00:00:10 =   20.0/s Avg:    20 Min:     3 Max:   392 Err:     0 (0.00%)
+2026-05-26 19:50:18,344 INFO o.a.j.JMeter: Generating Dashboard
+2026-05-26 19:50:18,344 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-05-26 19:50:18,358 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-05-26 19:50:18,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-05-26 19:50:18,456 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-05-26 19:50:18,461 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-05-26 19:50:18,461 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-05-26 19:50:18,468 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-05-26 19:50:18,470 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-05-26 19:50:18,470 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-05-26 19:50:18,470 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-05-26 19:50:18,491 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-05-26 19:50:18,491 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-05-26 19:50:18,492 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-05-26 19:50:18,492 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-05-26 19:50:18,497 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 1400 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-05-26 19:50:18,498 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-05-26 19:50:18,499 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 3000 samples
+2026-05-26 19:50:18,499 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 600 samples
+2026-05-26 19:50:18,499 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 200 samples
+2026-05-26 19:50:18,499 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 200 samples produced in 119ms on channel 0
+2026-05-26 19:50:18,499 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-05-26 19:50:18,565 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-05-26 19:50:18,567 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-05-26 19:50:18,567 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-05-26 19:50:18,567 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-05-26 19:50:18,568 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\reporte_jmeter\statistics.json
+2026-05-26 19:50:18,623 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-05-26 19:50:18,626 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\reporte_jmeter
+2026-05-26 19:50:18,737 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\reporte_jmeter, creating folder structure
+2026-05-26 19:50:18,741 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\apache-jmeter-5.6.3\bin\report-template' to 'C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\reporte_jmeter', got message: C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\reporte_jmeter, found non empty folder with following content [C:\Users\JOSUE QUIROZ\OneDrive - Universidad Peruana Unión\Despliege\api-orders\reporte_jmeter\statistics.json], will be ignored
+2026-05-26 19:50:19,095 INFO o.a.j.JMeter: Dashboard generated
